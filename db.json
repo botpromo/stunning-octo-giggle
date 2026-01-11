@@ -1,0 +1,14 @@
+{
+  "users": [],
+  "deposits": [],
+  "withdrawRequests": [],
+  "bets": {
+    "wingo": [],
+    "mines": [],
+    "aviator": []
+  },
+  "admin": {
+    "username": "admin9",
+    "password": "9club@123"
+  }
+}
